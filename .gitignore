@@ -1,0 +1,17 @@
+# STM32CubeIDE build directories
+Debug/
+Release/
+
+# Compiler and linker outputs
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+
+# Eclipse / STM32CubeIDE workspace state
+.metadata/
+
+# macOS Finder files
+.DS_Store
